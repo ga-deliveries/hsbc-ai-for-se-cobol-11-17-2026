@@ -58,17 +58,6 @@ Then check the records pack: **Terminal > Run Task > pack-records: show packed h
    - Replace: `Fee$$****`
    - Click **Replace All**.
 5. Search for `OVRD` and `Fee$` again. Every match should end in `****`. Then choose **File > Save**.
-## Start of Module 4: everyone copies their ACCTREC.cpy and FEEASSES.cbl into module-4/incident-1 folder
-
-Run these commands in the VS Code terminal:
-
-```
-cp ~/coursepack/module-3/ACCTREC.cpy ~/coursepack/module-4/incident-1
-```
-```
-cp ~/coursepack/module-3/FEEASSES.cbl ~/coursepack/module-4/incident-1
-```
-Check that they now show in the Explorer under **MODULE-4/INCIDENT-1**.
 
 ## Module 4, before Step 1 of the guided practice: mask the account numbers and customer IDs
 
